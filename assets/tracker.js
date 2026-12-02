@@ -153,12 +153,16 @@ function render(){
     const card = document.createElement("div");
     card.className = "card";
     const pr = predictOpen(c);
+    // If anything at this employer is open right now, say so instead of predicting the next window.
+    const live = (c.programs || []).filter(p => { const s = liveStatus(p); return s === "open" || s === "closing_soon"; });
+    const closes = live.map(p => p.closingDate).filter(Boolean).sort()[0];
+    const openLine = live.length ? `<div class="predict-line open-now">Open now${closes ? ` · closes ${fmtDate(closes)}` : ""}</div>` : "";
     card.innerHTML = `
       <div class="card-head">
         <div class="left"><span class="dot" style="background:${c.color}"></span><h3>${c.name}</h3></div>
         <span class="tag">${c.sector}</span>
       </div>
-      ${pr ? `<div class="predict-line">${pr.confirmed?"Opens":"Typically opens ~"}${pr.day?` ${pr.day} `:" "}${MN[pr.month]}${pr.days>=0?` · in ~${pr.days} days`:""}${pr.rolling?" · rolling, closes when full":""}${pr.confirmed?"":" (estimated)"}</div>`:""}
+      ${openLine ? openLine : pr ? `<div class="predict-line">${pr.confirmed?"Opens":"Typically opens ~"}${pr.day?` ${pr.day} `:" "}${MN[pr.month]}${pr.days>=0?` · in ~${pr.days} days`:""}${pr.rolling?" · rolling, closes when full":""}${pr.confirmed?"":" (estimated)"}</div>`:""}
       <div class="links">
         <a href="${c.govSearchUrl}" target="_blank">Gov ↗</a>
         <a href="https://www.ucas.com/explore/search/courses-beta?query=${encodeURIComponent(c.name)}" target="_blank">UCAS ↗</a>

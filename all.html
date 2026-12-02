@@ -147,7 +147,14 @@ function render(){
       shownCos++; shownProgs += progs.length;
       openProgs += progs.filter(p=>p.status==='open'||p.status==='closing_soon').length;
       const pr = daysUntilMonth(co.historicalCycles);
-      const predict = pr
+      // If anything at this employer is open right now, say so instead of predicting the next window.
+      const live = (co.programs || []).filter(p => p.status === 'open' || p.status === 'closing_soon');
+      const closes = live.map(p => p.closingDate).filter(Boolean).sort()[0];
+      const predict = live.length
+        ? '<div class="predict-line open-now">Open now'
+          + (closes ? ' &middot; closes ' + new Date(closes).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}) : '')
+          + '</div>'
+        : pr
         ? '<div class="predict-line">' + (pr.confirmed ? 'Opens' : 'Typically opens ~') + ' ' + MN[pr.month]
           + (pr.days>=0 ? ' &middot; in ~' + pr.days + ' days' : '')
           + (pr.rolling ? ' &middot; rolling, closes when full' : '')

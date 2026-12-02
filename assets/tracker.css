@@ -219,6 +219,7 @@ select, .seg {
 .card-head h3 { font-family: var(--serif); font-weight: 500; margin: 0; font-size: 19px; letter-spacing: -.01em; }
 .tag { font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border: 1px solid var(--border); padding: 3px 9px; border-radius: 999px; font-weight: 600; }
 .predict-line { font-size: 12px; color: var(--muted); padding: 10px 18px 0; }
+.predict-line.open-now { color: var(--green); font-weight: 600; }
 
 .links { display: flex; gap: 7px; flex-wrap: wrap; padding: 12px 18px; }
 .links a {
