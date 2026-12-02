@@ -95,6 +95,7 @@ function Get-Vacancies([string]$html) {
     $lm = [regex]::Match($block, 'das-!-color-dark-grey">\s*([^<]+?)\s*</p>'); if ($lm.Success) { $location = ($lm.Groups[1].Value.Trim() -replace '\s+',' ') }
     $cm = [regex]::Match($block, '<b>Training course</b>\s*([^<]+)</p>'); if ($cm.Success) { $course = $cm.Groups[1].Value.Trim() }
     $clm = [regex]::Match($block, 'Closes[^(<]*\(([^)]+)\)'); if ($clm.Success) { $closeRaw = $clm.Groups[1].Value.Trim() }
+    if (-not $closeRaw) { $clm2 = [regex]::Match($block, 'Closes on\s+([^<]+?)\s*<'); if ($clm2.Success) { $closeRaw = $clm2.Groups[1].Value.Trim() } }   # GOV.UK now prints 'Closes on Sunday 24 January 2027'
     $out += [pscustomobject]@{ id=$id; title=$title; employer=$employer; location=$location; course=$course; closeISO=(Parse-CloseDate $closeRaw) }
   }
   return $out
@@ -354,6 +355,9 @@ foreach ($s in $sectorFiles.Keys) {
         }
       }
       $co.programs = $progs
+    } else {
+      # GOV.UK answered but no longer lists this employer: any GOV.UK-sourced listing has closed.
+      foreach ($p in $co.programs) { if ($p.govVacancyId -and $p.status -ne 'closed') { $p.status = 'closed' } }
     }
     # else: leave the company's existing (seeded / pre-season) programs untouched.
     # Curated programmes carry official names researched from the employer's own site;
