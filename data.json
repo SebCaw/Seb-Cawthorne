@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T23:06:18Z",
+    "lastUpdated": "2026-12-11T01:08:03Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055565",
@@ -104,7 +104,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:00Z",
+        "checkedAt": "2026-12-11T01:07:46Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 7,
@@ -161,8 +161,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Manchester-4-Piccadilly-Place/XMLNAME-2027-Business-Banking-Degree-Apprenticeship-Programme-Manchester_JR-0000129406",
           "govVacancyId": null,
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09"
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11"
         },
         {
           "id": "barclays_wd_2027_business_banking_degree_apprenticeship_programme_northampton",
@@ -178,8 +178,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Business-Banking-Degree-Apprenticeship-Programme-Northampton_JR-0000129419",
           "govVacancyId": null,
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09"
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11"
         },
         {
           "id": "barclays_wd_uk_corporate_banking_degree_apprenticeship_programme_2027_belfast",
@@ -195,8 +195,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Belfast-Bedford-Street/UK-Corporate-Banking-Degree-Apprenticeship-Programme-2027-Belfast_JR-0000131878",
           "govVacancyId": null,
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09"
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11"
         },
         {
           "id": "barclays_wd_uk_corporate_banking_degree_apprenticeship_programme_2027_leeds",
@@ -212,8 +212,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Leeds-Park-Row/UK-Corporate-Banking-Degree-Apprenticeship-Programme-2027-Leeds_JR-0000125017",
           "govVacancyId": null,
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09"
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11"
         }
       ],
       "ats": {
@@ -225,7 +225,7 @@
         "exclude": "(?i)technology|developer|software|engineer|cyber|operations analyst|data scien"
       },
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:02Z",
+        "checkedAt": "2026-12-11T01:07:48Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 11,
@@ -233,7 +233,7 @@
         "note": ""
       },
       "atsCheck": {
-        "checkedAt": "2026-12-09T23:06:03Z",
+        "checkedAt": "2026-12-11T01:07:49Z",
         "ok": true,
         "total": 15,
         "kept": 4,
@@ -311,7 +311,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:04Z",
+        "checkedAt": "2026-12-11T01:07:50Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 4,
@@ -408,7 +408,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:05Z",
+        "checkedAt": "2026-12-11T01:07:51Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 3,
@@ -470,7 +470,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:05Z",
+        "checkedAt": "2026-12-11T01:07:52Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 1,
@@ -532,7 +532,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:06Z",
+        "checkedAt": "2026-12-11T01:07:53Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 10,
@@ -594,7 +594,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:07Z",
+        "checkedAt": "2026-12-11T01:07:54Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -707,7 +707,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:09Z",
+        "checkedAt": "2026-12-11T01:07:55Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -761,8 +761,8 @@
           "closingDate": "2026-12-15",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
           "govVacancyId": "VAC2000062674",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674"
@@ -778,8 +778,8 @@
           "closingDate": "2026-12-15",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
           "govVacancyId": "VAC2000062769",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769"
@@ -795,8 +795,8 @@
           "closingDate": "2026-12-29",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691",
           "govVacancyId": "VAC2000062691",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691"
@@ -812,8 +812,8 @@
           "closingDate": "2027-01-12",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
           "govVacancyId": "VAC2000062758",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758"
@@ -829,15 +829,15 @@
           "closingDate": "2027-01-26",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685",
           "govVacancyId": "VAC2000062685",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685"
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:10Z",
+        "checkedAt": "2026-12-11T01:07:56Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 71,
@@ -916,7 +916,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:06:11Z",
+        "checkedAt": "2026-12-11T01:07:57Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
