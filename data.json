@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T23:29:54Z",
+    "lastUpdated": "2026-12-15T04:31:59Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055565",
@@ -104,7 +104,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:38Z",
+        "checkedAt": "2026-12-15T04:31:46Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 7,
@@ -161,8 +161,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Manchester-4-Piccadilly-Place/XMLNAME-2027-Business-Banking-Degree-Apprenticeship-Programme-Manchester_JR-0000129406",
           "govVacancyId": null,
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13"
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15"
         },
         {
           "id": "barclays_wd_2027_business_banking_degree_apprenticeship_programme_northampton",
@@ -178,8 +178,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Business-Banking-Degree-Apprenticeship-Programme-Northampton_JR-0000129419",
           "govVacancyId": null,
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13"
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15"
         },
         {
           "id": "barclays_wd_uk_corporate_banking_degree_apprenticeship_programme_2027_belfast",
@@ -195,8 +195,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Belfast-Bedford-Street/UK-Corporate-Banking-Degree-Apprenticeship-Programme-2027-Belfast_JR-0000131878",
           "govVacancyId": null,
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13"
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15"
         },
         {
           "id": "barclays_wd_uk_corporate_banking_degree_apprenticeship_programme_2027_leeds",
@@ -212,8 +212,8 @@
           "closingDate": null,
           "applyUrl": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Leeds-Park-Row/UK-Corporate-Banking-Degree-Apprenticeship-Programme-2027-Leeds_JR-0000125017",
           "govVacancyId": null,
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13"
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15"
         }
       ],
       "ats": {
@@ -225,7 +225,7 @@
         "exclude": "(?i)technology|developer|software|engineer|cyber|operations analyst|data scien"
       },
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:39Z",
+        "checkedAt": "2026-12-15T04:31:47Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 11,
@@ -233,7 +233,7 @@
         "note": ""
       },
       "atsCheck": {
-        "checkedAt": "2026-12-13T23:29:40Z",
+        "checkedAt": "2026-12-15T04:31:47Z",
         "ok": true,
         "total": 15,
         "kept": 4,
@@ -311,7 +311,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:41Z",
+        "checkedAt": "2026-12-15T04:31:48Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 4,
@@ -408,7 +408,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:42Z",
+        "checkedAt": "2026-12-15T04:31:49Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 3,
@@ -470,7 +470,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:43Z",
+        "checkedAt": "2026-12-15T04:31:50Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 1,
@@ -532,7 +532,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:44Z",
+        "checkedAt": "2026-12-15T04:31:51Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 10,
@@ -594,7 +594,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:44Z",
+        "checkedAt": "2026-12-15T04:31:51Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -707,7 +707,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:46Z",
+        "checkedAt": "2026-12-15T04:31:53Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -751,52 +751,18 @@
       ],
       "programs": [
         {
-          "id": "VAC2000062674",
-          "name": "Consumer Financial Services Professional Apprentice - Leeds",
-          "standard": "Level 6",
-          "location": "Leeds (LS1 4AP)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-15",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
-          "govVacancyId": "VAC2000062674",
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13",
-          "customerFacing": "internal",
-          "nameConfidence": "official",
-          "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674"
-        },
-        {
-          "id": "VAC2000062769",
-          "name": "Job Posting Title Digital &amp; Technology Solutions Degree Apprenticeship - Manchester",
-          "standard": "Level 6",
-          "location": "Manchester (M1 3HU)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-15",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
-          "govVacancyId": "VAC2000062769",
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13",
-          "customerFacing": "internal",
-          "nameConfidence": "official",
-          "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769"
-        },
-        {
           "id": "VAC2000062691",
           "name": "Consumer Financial Services Professional Apprentice - Bristol",
           "standard": "Level 6",
           "location": "Bristol (BS1 5LF)",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2026-12-29",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691",
           "govVacancyId": "VAC2000062691",
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691"
@@ -812,8 +778,8 @@
           "closingDate": "2027-01-12",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
           "govVacancyId": "VAC2000062758",
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758"
@@ -829,15 +795,49 @@
           "closingDate": "2027-01-26",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685",
           "govVacancyId": "VAC2000062685",
-          "firstSeen": "2026-12-13",
-          "lastSeen": "2026-12-13",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685"
+        },
+        {
+          "id": "VAC2000062674",
+          "name": "Consumer Financial Services Professional Apprentice - Leeds",
+          "standard": "Level 6",
+          "location": "Leeds (LS1 4AP)",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
+          "govVacancyId": "VAC2000062674",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "customerFacing": "internal",
+          "nameConfidence": "official",
+          "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674"
+        },
+        {
+          "id": "VAC2000062769",
+          "name": "Job Posting Title Digital &amp; Technology Solutions Degree Apprenticeship - Manchester",
+          "standard": "Level 6",
+          "location": "Manchester (M1 3HU)",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
+          "govVacancyId": "VAC2000062769",
+          "firstSeen": "2026-12-15",
+          "lastSeen": "2026-12-15",
+          "customerFacing": "internal",
+          "nameConfidence": "official",
+          "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769"
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:47Z",
+        "checkedAt": "2026-12-15T04:31:53Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 71,
@@ -916,7 +916,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-13T23:29:48Z",
+        "checkedAt": "2026-12-15T04:31:54Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
