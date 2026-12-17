@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T01:17:31Z",
+    "lastUpdated": "2026-12-17T14:52:50Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055565",
@@ -104,7 +104,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:13Z",
+        "checkedAt": "2026-12-17T14:52:32Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 7,
@@ -225,7 +225,7 @@
         "exclude": "(?i)technology|developer|software|engineer|cyber|operations analyst|data scien"
       },
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:15Z",
+        "checkedAt": "2026-12-17T14:52:34Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 11,
@@ -233,7 +233,7 @@
         "note": ""
       },
       "atsCheck": {
-        "checkedAt": "2026-12-17T01:17:16Z",
+        "checkedAt": "2026-12-17T14:52:34Z",
         "ok": true,
         "total": 12,
         "kept": 4,
@@ -311,7 +311,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:17Z",
+        "checkedAt": "2026-12-17T14:52:36Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 4,
@@ -408,7 +408,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:18Z",
+        "checkedAt": "2026-12-17T14:52:37Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 3,
@@ -470,7 +470,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:19Z",
+        "checkedAt": "2026-12-17T14:52:38Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 1,
@@ -532,7 +532,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:20Z",
+        "checkedAt": "2026-12-17T14:52:38Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 10,
@@ -594,12 +594,12 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:21Z",
-        "reachable": true,
-        "httpStatus": 200,
+        "checkedAt": "2026-12-17T14:52:39Z",
+        "reachable": false,
+        "httpStatus": 403,
         "mentions": 0,
         "openSignal": false,
-        "note": "page loaded but no apprenticeship text - likely JavaScript-rendered"
+        "note": "blocked - check manually in the browser"
       }
     },
     {
@@ -707,7 +707,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:22Z",
+        "checkedAt": "2026-12-17T14:52:40Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -803,7 +803,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:23Z",
+        "checkedAt": "2026-12-17T14:52:41Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 71,
@@ -882,7 +882,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-17T01:17:25Z",
+        "checkedAt": "2026-12-17T14:52:43Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
